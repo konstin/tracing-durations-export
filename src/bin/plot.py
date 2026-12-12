@@ -12,7 +12,7 @@
 """
 Usage:
 ```shell
-uv run src/bin/plot.py traces.ndjson
+uv run --preview src/bin/plot.py traces.ndjson
 ```
 """
 
